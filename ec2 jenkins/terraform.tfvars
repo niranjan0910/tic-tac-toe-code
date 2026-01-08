@@ -1,0 +1,6 @@
+instance_type = "c7i-flex.large"
+ami           = "ami-0ecb62995f68bb549"
+key_name      = "my_key"
+volume_size   = "30"
+region_name   = "us-east-1"
+server_name   = "JENKINS-SERVER"
